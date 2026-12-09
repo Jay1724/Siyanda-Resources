@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-08T18:03:24Z",
+  "updated": "2026-12-09T20:33:25Z",
   "currency": "USD",
   "unit": "toz",
-  "usd_zar": 17.4301,
+  "usd_zar": 17.4233,
   "items": [
     {
       "name": "Gold",
-      "price": 3769.12,
-      "change_pct": 0.29
+      "price": 3779.13,
+      "change_pct": 0.27
     },
     {
       "name": "Silver",
-      "price": 45.1,
-      "change_pct": 0.48
+      "price": 45.7,
+      "change_pct": 1.32
     },
     {
       "name": "Platinum",
-      "price": 1345.4,
-      "change_pct": -1.26
+      "price": 1369.71,
+      "change_pct": 1.81
     },
     {
       "name": "Palladium",
-      "price": 939.25,
-      "change_pct": -1.61
+      "price": 932.53,
+      "change_pct": -0.72
     }
   ],
   "baseline": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "prices": {
-      "Gold": 3758.06,
-      "Silver": 44.89,
-      "Platinum": 1362.55,
-      "Palladium": 954.66
+      "Gold": 3769.12,
+      "Silver": 45.1,
+      "Platinum": 1345.4,
+      "Palladium": 939.25
     }
   }
 }
